@@ -34,7 +34,7 @@ All chapter activity, from events to online spaces and chats, follows the [Globa
 
 ## 6. Represent the Brand Correctly
 
-- Use only your `@globalai.community` email for chapter business: member communication and owning your chapter's accounts.
+- Use only the chapter email associated with your account as a chapter lead on the Global AI Community platform for chapter business: member communication and owning your chapter's accounts.
 - Follow the [brand guidelines](/branding/) for logos, colors, and templates.
 
 ## 7. Stay Not-for-Profit

@@ -12,7 +12,7 @@ Not approved yet? Start with [Start a Global AI Chapter](/new-chapter). It cover
 
 ## Getting set up
 
-Your welcome package includes your chapter's `@globalai.community` email address. Please don't buy domains or create email addresses yourself; HQ manages these centrally.
+Your welcome package includes the chapter email associated with your account as a chapter lead on the Global AI Community platform. Please don't buy domains or create email addresses yourself; HQ manages these centrally.
 
 ### Chapter email
 
