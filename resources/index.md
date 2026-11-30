@@ -33,6 +33,6 @@ Check the source repository and try the exercises before your event. Historical 
 
 ## Manage your chapter and events
 
-Open your [chapter dashboard](https://globalai.community/my/chapters) to manage your chapter. Use [Event Organization 101](/organisers-101/) for the planning and publishing overview.
+Open your [chapter dashboard](https://globalai.community/my/chapters) to manage your chapter. Use [Event Organization 101](/organisers-101/) for the planning overview and the [event management walkthrough](/platform-event-management) to create and publish events, manage registrations, message attendees, check people in, and submit event reports.
 
-A detailed event-management walkthrough is still being prepared. For help with registrations, check-in, attendee communication, or event reports, contact [support@globalai.community](mailto:support@globalai.community).
+For anything the walkthrough doesn't cover, contact [support@globalai.community](mailto:support@globalai.community).

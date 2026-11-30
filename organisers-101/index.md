@@ -28,7 +28,7 @@ Include:
     - Accessibility info
     - RSVP deadline
 
-When the event is ready, you can enable registration.
+When the event is ready, you can enable registration. The [event management walkthrough](/platform-event-management) covers each step on the platform, from registration and agenda to check-in and the event report.
 
 ## 5. Promote Your Event
 - Share on social media – LinkedIn, X/Twitter, Instagram, etc.
