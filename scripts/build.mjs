@@ -1,5 +1,5 @@
 import { readdir, readFile, writeFile, mkdir, cp, rm, stat } from 'node:fs/promises';
-import { join, dirname, resolve } from 'node:path';
+import { join, dirname, resolve, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import MiniSearch from 'minisearch';
 import { directories, metadataFor, pathToUrl, redirects, site } from '../web/content.mjs';
@@ -15,7 +15,7 @@ export async function contentPaths(directory = root) {
   const paths = [];
   for (const entry of (await readdir(directory, { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name))) {
     if (entry.isFile() && entry.name.endsWith('.md') && !['README.md', 'AGENTS.md'].includes(entry.name)) {
-      paths.push(join(directory, entry.name).slice(root.length + 1));
+      paths.push(join(directory, entry.name).slice(root.length + 1).split(sep).join('/'));
     } else if (entry.isDirectory() && (directory !== root || entry.name in directories)) {
       paths.push(...await contentPaths(join(directory, entry.name)));
     }

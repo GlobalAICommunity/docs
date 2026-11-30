@@ -21,7 +21,7 @@ Offboarding is the process of formally closing a chapter, whether by choice (org
 2. **Communicate to members.** Post a farewell/closure announcement on the chapter's Meetup, socials, and Discord, thanking the community and pointing members to nearby chapters or the global community.
 3. **Wind-down period.** Allow a short window (suggested: 30 days) for any in-flight events or commitments to be honored or cancelled gracefully.
 4. **Revoke access and hand back assets:**
-   - Chapter `@globalai.community` email account is deactivated.
+   - The chapter email associated with the organizer's account as a chapter lead on the Global AI Community platform is deactivated.
    - Ownership of the Meetup group is transferred back to the [Global AI Community Network](https://www.meetup.com/pro/the-global-ai-community/) or archived.
    - LinkedIn Showcase page is archived or unpublished.
    - Discord roles/permissions for the organizers are removed; the chapter's dedicated channels (if any) are archived.
