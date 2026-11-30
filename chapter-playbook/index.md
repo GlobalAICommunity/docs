@@ -121,7 +121,7 @@ The chapter-lead channels on Discord are where organizers swap ideas, ask questi
 
 ### Use the tools and benefits
 
-Azure and Canva help you build demos and design.
+Azure credits help you build demos and run hands-on labs.
 
 [Tools & benefits](/chapter-benefits/)
 

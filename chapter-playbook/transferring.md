@@ -25,7 +25,7 @@ Sometimes a chapter doesn't need to close, it just needs new leadership. Transfe
 3. **Leadership review.** Global AI Community leadership confirms the incoming organizer(s) understand and accept the [chapter responsibilities](/chapter-playbook/requirements) and [Code of Conduct](/chapter-playbook/code-of-conduct).
 4. **Handover checklist:**
    - The chapter email associated with the outgoing organizer's account as a chapter lead on the Global AI Community platform is reset and passed to the new organizer(s)
-   - Meetup group admin/organizer roles updated
+   - If the chapter runs its own Meetup group, its admin/organizer roles are updated
    - Discord chapter-lead channel access updated; old organizer removed, new organizer added
    - LinkedIn Showcase page admin access updated
    - Chapter Dashboard organizer list updated (profile, photo, socials)

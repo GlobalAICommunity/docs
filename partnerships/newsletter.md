@@ -1,6 +1,6 @@
 ---
 layout: landing
-title: Reach 100,000+ people building with AI.
+title: Reach 90,000+ people building with AI.
 description: Global AI Weekly is our curated weekly publication for AI developers, data scientists, students, professionals, and community leaders. Share something genuinely useful with them.
 eyebrow: Global AI Weekly for partners
 actions:
@@ -14,7 +14,7 @@ actions:
 
 <section class="landing-section">
 <div class="newsletter-stats">
-<div><strong>100,000+</strong><span>subscribers</span></div>
+<div><strong>90,000+</strong><span>subscribers (November 2026)</span></div>
 <div><strong>Weekly</strong><span>AI news, resources, events, and learning</span></div>
 <div><strong>€500</strong><span>per partner article, per edition</span></div>
 </div>

@@ -17,10 +17,6 @@ Below is a quick guide to all chapter benefits, with links to the dedicated page
 - [Azure Subscription Activation Guide](azure-client.md)
   - Step-by-step walkthrough for turning sponsorship approval into a usable Azure subscription.
 
-- [Canva Pro Access](canva.md)
-  - Request Canva Pro for branded event graphics and promotional materials.
-  - Available to eligible active chapter leads with published Global AI events.
-
 ## How to use this page
 
 Visit the dedicated page for each benefit to find:

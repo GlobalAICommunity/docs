@@ -54,7 +54,7 @@ export const navigation = {
   chapters: [
     ['Get started', ['chapter-playbook/index.md', 'new-chapter.md', 'chapter-playbook/onboarding.md']],
     ['Run your chapter', ['chapter-playbook/requirements.md', 'chapter-playbook/code-of-conduct.md', 'chapter-playbook/discord.md', 'chapter-playbook/linkedin.md', 'chapter-playbook/advisory-board.md']],
-    ['Tools & benefits', ['chapter-benefits/index.md', 'chapter-benefits/azure.md', 'chapter-benefits/azure-client.md', 'chapter-benefits/canva.md']],
+    ['Tools & benefits', ['chapter-benefits/index.md', 'chapter-benefits/azure.md', 'chapter-benefits/azure-client.md']],
     ['Content & creative', ['resources/index.md', 'workshops.md', 'presentations.md', 'branding/index.md', 'event-photography-checklist.md']],
     ['Useful next steps', ['organisers-101/index.md']],
   ],
@@ -102,11 +102,6 @@ export const guides = {
 
 const guideParents = Object.fromEntries(Object.entries(guides).flatMap(([parent, children]) => children.map(child => [child, parent])));
 
-const reviewNotes = {
-  application: 'The chapter guides have linked to different application forms. Confirm the current application route with support@globalai.community before applying.',
-  meetup: 'Meetup support has been retired. Confirm the current steps for setting up your chapter on the Global AI Community platform with support@globalai.community.',
-};
-
 // These are editorial review flags, not replacements for the policies they describe.
 export const overrides = {
   'chapter-playbook/index.md': { headingAliases: { 'chapter-playbook': 'run-a-chapter', 'quick-reference': 'what-do-you-need-to-do' } },
@@ -115,7 +110,6 @@ export const overrides = {
   'construct.md': { movedAnchors: { 'event-format-2-hours': 'construct/format.md#event-format-2-hours', 'ready-to-use-labs': 'construct/format.md#ready-to-use-labs', 'suggested-challenge-themes': 'construct/format.md#suggested-challenge-themes', 'what-you-need': 'construct/format.md#what-you-need', 'organizer-checklist': 'construct/checklist.md' } },
   'branding/index.md': { headingAliases: { 'typography-specifications': 'typography', 'primary-colors': 'colors', 'accent-colors': 'colors', 'gray-scale': 'colors', 'color-usage-guidelines': 'accessibility' } },
   'new-chapter.md': {
-    review: [reviewNotes.application],
     summary: 'Eligibility, responsibilities, and the application process for a new local chapter.',
     headingAliases: {
       'guidelines-for-starting-your-chapter': 'what-a-chapter-is',
@@ -132,7 +126,6 @@ export const overrides = {
     },
   },
   'chapter-playbook/onboarding.md': {
-    review: [reviewNotes.application, reviewNotes.meetup],
     headingAliases: { 'step-by-step-process': 'eligibility', 'meetup-group': 'events-on-the-global-ai-community-platform' },
   },
   'chapter-playbook/requirements.md': { review: ['The escalation process at the end of this page is a proposal, not an approved policy.'] },
@@ -140,7 +133,6 @@ export const overrides = {
   'chapter-playbook/transferring.md': { status: 'draft' },
   'chapter-playbook/code-of-conduct.md': { review: ['The linked chapter offboarding process is still a draft. The official Code of Conduct remains the authoritative reference.'] },
   'chapter-benefits/meetup.md': { status: 'archived', section: 'updates', title: 'Meetup retirement notice' },
-  'chapter-benefits/canva.md': { review: ['The request process is marked as being updated. Confirm availability and current eligibility with support before relying on this benefit.'] },
   'platform-event-management.md': { status: 'draft', summary: 'A placeholder for future event publishing, registration, check-in, and reporting guidance.' },
   'ignite-localhost.md': { guideTitle: 'Ignite //localhost', headingAliases: { 'from-application-to-reporting': 'tl-dr-for-hosts' } },
   'ignite-localhost/create-event.md': { navTitle: 'Create your event' },
@@ -160,7 +152,6 @@ export const overrides = {
       'expose-your-products-and-services': 'give-people-the-tools-to-try-an-idea',
       'agentcon-2027-sponsorship': 'global-ai-conference-2027-sponsorship',
     },
-    review: ['Audience metrics are under review across partner materials. Request dated, approved figures from HQ when preparing an agreement.'],
   },
   'partnerships/newsletter.md': {
     headingAliases: {
@@ -183,7 +174,6 @@ export const overrides = {
     navTitle: 'Call for speakers template',
     headingAliases: { 'global-ai-conference-call-for-speakers-cfs-page': 'global-ai-community-connect-call-for-speakers-cfs-page' },
   },
-  'global-ai-conference/application-and-timeline.md': { review: ['The application form is not linked in this guide yet. Contact support@globalai.community for the current application route.'] },
   'global-ai-connect.md': { movedAnchors: { 'suggested-formats': 'global-ai-connect/formats.md', 'organizer-flow': 'global-ai-connect/checklist.md' } },
   'agentcamp/index.md': { movedAnchors: { 'organize-a-bootcamp': 'agentcamp/checklist.md' }, summary: 'The Global AI Bootcamp season for February–April 2027. Organizer materials are still to be announced.' },
   'agentcamp/register.md': { title: 'AgentCamp 2026 · registration' },
@@ -209,6 +199,7 @@ export const redirects = {
   'agentcon/sponsors.md': `${conferenceSite}sponsor.html`,
   'partnerships/agentcon-sponsorship.md': `${conferenceSite}sponsor.html`,
   'streamyard.md': 'chapter-benefits/index.md',
+  'chapter-benefits/canva.md': 'chapter-benefits/index.md',
   ...Object.fromEntries(['appendices', 'application-and-approval-process', 'core-requirments', 'day-of-event-playbook',
     'eligibility-and-roles', 'event-overview', 'marketing-promotion-branding', 'planning-timeline', 'post-event tasks', 'venue-logistics']
     .map(name => [`agentcon/${name}.md`, 'conference.md'])),

@@ -94,7 +94,7 @@ export function homePage(page) {
       <div class="task-grid">
         ${taskCard('new-chapter.md', 'Start a chapter', 'Bring the community to your city.', 'chapters')}
         ${taskCard('events.md', 'Plan your next event', 'Choose a format and find your next steps.', 'events')}
-        ${taskCard('chapter-benefits/index.md', 'Get tools & benefits', 'Azure credits, Canva, and organizer support.', 'resources')}
+        ${taskCard('chapter-benefits/index.md', 'Get tools & benefits', 'Azure credits and organizer support.', 'resources')}
         ${taskCard('resources/index.md', 'Find talks & workshops', 'Spend less time starting from scratch.', 'resources')}
         ${taskCard('branding/index.md', 'Make it look like Global AI', 'Logos, typography, colors, and templates.', 'brand')}
         ${taskCard('partnerships/overview.md', 'Partner with us', 'Find the right partnership and talk to HQ.', 'partners')}
