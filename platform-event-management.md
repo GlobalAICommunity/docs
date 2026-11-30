@@ -45,6 +45,11 @@ Select an event under **Events** to open its dashboard. Upcoming and past events
 
 The **Event process** checklist on the dashboard follows the same order as this page: event created, event approved, registrations opened, communicate, check in attendees, evaluations, and event report.
 
+<figure class="event-guide-image">
+<img src="/media/platform-event-management/01-dashboard.png" alt="Event dashboard showing the event summary, Approved status, attendee counts, evaluation ratings, and the Event process checklist">
+<figcaption>The event dashboard with attendee counts and the <strong>Event process</strong> checklist.</figcaption>
+</figure>
+
 The bottom of the dashboard has **Cancel event** and **Delete event**. Neither can be undone. When cancelling, you can keep the event visible on public pages with a **Cancelled** label. This is usually better than deleting it, because attendees can still see what happened.
 
 ## 3. Edit the event
@@ -58,12 +63,17 @@ Open **Edit** and work through the sections. Each section has its own save butto
 
 ## 4. Open registration and manage capacity
 
-Open **Edit** › **Registrations**:
+Open **Edit** › **Registrations**. Attendees register on your public event page and receive a QR ticket.
 
-- **Event capacity**: the maximum number of attendees.
+- **Event capacity**: the maximum number of attendees. Use 0 for unlimited.
 - **Registration open**: turn registration on when the event is ready to share.
 - **Auto approve registrations**: approve everyone automatically. Leave it off if you want to review registrations yourself.
 - **Enable waitlist**: let people join a waitlist when the event is full.
+
+<figure class="event-guide-image">
+<img src="/media/platform-event-management/02-registrations.png" alt="Edit Registrations screen with event capacity, Registration open, Auto approve registrations, and Enable waitlist toggles">
+<figcaption>Set the capacity and open registration under <strong>Edit</strong> › <strong>Registrations</strong>.</figcaption>
+</figure>
 
 Every registration asks for email, first name, last name, company, and job title, and uses the city, country, and year of birth from the member's profile. You can also ask for a mobile phone number, GitHub profile, or LinkedIn profile, and add your own questions with **Add question**. Only ask for what you need, and never for sensitive personal details.
 
@@ -96,6 +106,11 @@ Treat exported attendee data as personal data: keep it private, use it only for 
 - **Simple agenda**: add sessions and service items (such as doors open or a break) for a single track. Use **Import/export** to download the agenda as CSV or replace it by importing a CSV with the same columns.
 - **Sessionize** or **Evntz.Studio**: connect an API endpoint or feed to show multi-track schedules and speaker profiles from those tools.
 
+<figure class="event-guide-image">
+<img src="/media/platform-event-management/05-agenda.png" alt="Edit Agenda screen with options No agenda yet, Internal schedule, Simple agenda, Sessionize, and Evntz.Studio">
+<figcaption>Choose how to build the agenda under <strong>Edit</strong> › <strong>Agenda</strong>.</figcaption>
+</figure>
+
 ## 6. Communicate with attendees
 
 The **Messages** tab sends emails to all **approved** attendees. Each message is also delivered to the attendee's mailbox on the platform.
@@ -107,6 +122,11 @@ The **Messages** tab sends emails to all **approved** attendees. Each message is
 | **Send RSVP request** | Ask attendees to confirm they are still coming. |
 | **Send message** | Send an update from the organizer, such as a venue or time change. Plain text; links become clickable. |
 | **Send evaluation** | Ask attendees for feedback after the event, with an optional custom message. |
+
+<figure class="event-guide-image">
+<img src="/media/platform-event-management/03-messages.png" alt="Messages tab with Send tickets, Send reminder, Send RSVP request, Send message, and Send evaluation actions">
+<figcaption>Messages go to all approved attendees.</figcaption>
+</figure>
 
 **Sent history** shows what was sent and when. "Sent at" confirms the email was handed to the email provider, not that it reached every inbox.
 
@@ -121,8 +141,13 @@ To let volunteers scan tickets, open **Settings** › **Scanner**, enter the vol
 ## 8. After the event
 
 1. **Send the evaluation** from the **Messages** tab, or let the automated email do it. Results appear on the dashboard.
-2. **Submit the event report** in the **Event Report** tab: in-person, virtual, total, and workshop attendees, and **How did the event go?** Photos and YouTube video or playlist links are shown publicly on the event page and saved automatically. Select **Save report** to submit the numbers and write-up.
+2. **Submit the event report** in the **Event Report** tab: in-person, virtual, and workshop attendees (the total is calculated automatically), and **How did the event go?** Photos and YouTube video or playlist links are shown publicly on the event page and saved automatically. Select **Save report** to submit the numbers and write-up.
 3. **Share a recap** with photos and thanks to your speakers and sponsors. See the [event photography checklist](/event-photography-checklist).
+
+<figure class="event-guide-image">
+<img src="/media/platform-event-management/04-report.png" alt="Event Report tab with in-person, virtual, total, and workshop attendee fields">
+<figcaption>Enter attendance numbers in the <strong>Event Report</strong> tab, then add the summary, photos, and videos.</figcaption>
+</figure>
 
 Global calendar programs may have extra reporting requirements and deadlines. For example, see [Ignite &#47;&#47;localhost reporting](/ignite-localhost/reporting).
 
