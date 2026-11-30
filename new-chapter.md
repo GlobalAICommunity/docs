@@ -41,7 +41,7 @@ The [chapter requirements](/chapter-playbook/requirements) explain each commitme
 ## How to apply
 
 1. **Talk to people first.** [Join our Discord](https://discord.gg/NMryZKPC3m), head to `#general`, and ask experienced chapter leads about starting a chapter. Many are happy to mentor.
-2. **Apply.** When you're ready, [fill in the chapter application](https://globalai.community/my/chapter-application).
+2. **Apply.** When you're ready, [fill in the chapter application](https://globalai.community/my/chapter-application). You need to sign in to (or create) your Global AI Community account first; this is the only application route.
 3. **Wait for the monthly review.** HQ reviews new chapter requests once a month, in the month after you apply. For example, an application sent in March is reviewed in April.
 4. **Get your welcome package.** If your chapter is approved, you receive the chapter email credentials associated with your account as a chapter lead on the Global AI Community platform. Then follow the [onboarding checklist](/chapter-playbook/onboarding).
 

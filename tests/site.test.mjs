@@ -84,7 +84,7 @@ test('the partner landing page keeps its URL, anchors, terms and contact routes 
     }
   }
   const partner = await htmlFor(cases[0][0]);
-  assert.match(partner, /<details class="review-notice" open>/);
+  assert.doesNotMatch(partner, /<details class="review-notice"/);
   assert.match(partner, /€6,000/);
   assert.match(partner, /€500/);
   assert.doesNotMatch(partner, /250,000|70,000|50,000|200\+/);
@@ -155,7 +155,9 @@ test('archived offers, meeting recaps, drafts and contradictory guidance are vis
   assert.match(await htmlFor('agentcamp/register.md'), /Archived edition/);
   assert.match(await htmlFor('chapter-leads-meeting/january-2026.md'), /Meeting archive/);
   assert.match(await htmlFor('chapter-playbook/offboarding.md'), /Draft · not approved policy/);
-  assert.match(await htmlFor('chapter-playbook/onboarding.md'), /different application forms/);
+  const onboarding = await htmlFor('chapter-playbook/onboarding.md');
+  assert.doesNotMatch(onboarding, /review-notice/);
+  assert.match(onboarding, /fund and manage it yourself/);
   assert.equal(metadataFor('agentcamp/index.md').status, 'current');
   assert.equal(metadataFor('agentcamp/register.md').status, 'archived');
   assert.throws(() => metadataFor('unclassified.md'), /Assign a section/);
@@ -180,7 +182,10 @@ test('current chat guidance distinguishes community Discord from internal Slack 
   }
   const formats = pages.get('event-format.md');
   assert.ok(formats.links.includes('https://gaic.io/discord'));
-  assert.match(metadataFor('global-ai-conference/application-and-timeline.md').review.join(' '), /application form is not linked/);
+  const application = pages.get('global-ai-conference/application-and-timeline.md');
+  assert.ok(!metadataFor('global-ai-conference/application-and-timeline.md').review.some(note => /application form is not linked/.test(note)));
+  assert.ok(application.links.includes('https://globalai.community/my/events/add?kind=global'));
+  assert.match(application.plainText, /Global AI Community Connect/);
 });
 
 test('StreamYard is removed and its old URL redirects to chapter benefits', () => {
@@ -191,6 +196,16 @@ test('StreamYard is removed and its old URL redirects to chapter benefits', () =
     assert.doesNotMatch(page.content, /streamyard/i, path);
   }
   assert.match(pages.get('chapter-leads-meeting/january-2026.md').content, /Slack will remain active only until \*\*February 28th\*\*/);
+});
+
+test('Canva is removed and its old URL redirects to chapter benefits', () => {
+  assert.ok(!pages.has('chapter-benefits/canva.md'));
+  assert.equal(redirects['chapter-benefits/canva.md'], 'chapter-benefits/index.md');
+  for (const [path, page] of pages) {
+    if (path.startsWith('chapter-leads-meeting/')) continue;
+    assert.doesNotMatch(page.content, /\bcanva\b/i, path);
+  }
+  assert.match(pages.get('chapter-leads-meeting/november-2025.md').content, /Canva Pro for Chapter Leads/);
 });
 
 test('Markdown renders nested details, notices, alerts, badges and responsive tables', async () => {

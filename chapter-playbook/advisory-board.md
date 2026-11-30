@@ -4,7 +4,7 @@ outline: deep
 
 # Advisory Board
 
-The Global AI Community has grown to more than 200 chapters across over 70 countries. The Advisory Board helps ensure that the direction of the community is shaped by the people who build and support it.
+The Global AI Community has grown to 190 chapters across over 70 countries. The Advisory Board helps ensure that the direction of the community is shaped by the people who build and support it.
 
 The Advisory Board works alongside the [Stichting Global AI Community board](https://globalai.community/about/board) and gives chapter leads and long-time community members a formal voice. It provides input on topics such as:
 
