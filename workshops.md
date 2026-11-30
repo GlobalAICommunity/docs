@@ -1,5 +1,6 @@
 # Workshops
-There are 3 workshops available. 
+
+**Archived 2025 catalog.** These workshops come from Global AI Bootcamp 2025. Their GitHub repositories are archived and the hosted workshop sites are offline, so they are no longer maintained. You can still reuse the material, but test every step against current services before your event. Links verified 30 November 2026.
 
 ## Interacting with Multimodal models in GitHub Models and Microsoft Copilot
 
@@ -8,7 +9,7 @@ Innovate with Azure OpenAI's GPT-4o multimodal model in this hands-on experience
 **Duration:** 60 Minutes        
 **Level:** Beginner        
 
-**> [Workshop content](https://workshop-github-models.globalaibootcamp.com/)**     
+**> Workshop content: the hosted site is offline; use the GitHub repo**     
 **> [Workshop slidedeck](https://globalaibootcamp25.blob.core.windows.net/workshops/globalaibootcamp-workshop-github-models.pptx)**  
 **> [Github Repo](https://github.com/GlobalAICommunity/global-ai-bootcamp-2025-workshop-models-in-github)**     
 
@@ -23,7 +24,7 @@ Dive into the world of intelligent conversational agents with Azure AI Agent Ser
 **Duration:** 90 Minutes        
 **Level:** Moderate        
 
-**> [Workshop content](https://workshop-ai-agents.globalaibootcamp.com/)**     
+**> Workshop content: the hosted site is offline; use the GitHub repo**     
 **> [Workshop slidedeck](https://globalaibootcamp25.blob.core.windows.net/workshops/globalaibootcamp-workshop-ai-agents.pptx)**     
 **> [Github Repo](https://github.com/GlobalAICommunity/global-ai-bootcamp-2025-workshop-ai-agents)**     
 
