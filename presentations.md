@@ -2,6 +2,8 @@
 
 We have collected content that you can deliver at your Global AI event, remember you are encouranged to present your own stories, but below you find a great list of content that will help you!
 
+**Archived 2025 catalog.** These decks come from Global AI Bootcamp 2025 and Microsoft AI Tour 2024?2025. All of the linked repositories are archived and no longer maintained. Service names, demos and prerequisites may have changed, so check each one before you present it. Links verified 30 November 2026.
+
 
 ## Official Global AI Slidedecks
 
@@ -61,16 +63,16 @@ Another great resource for presentations for your community is this years Micros
 - [BRK420: Securing AI applications on Azure](https://github.com/microsoft/aitour-securing-ai-apps-on-azure)
 - [BRK421: Data security for AI](https://github.com/microsoft/aitour-data-security-for-ai)
 - [BRK422: GitHub Advanced Security: Securing your Workflow](https://github.com/microsoft/aitour-github-advanced-security-workflow)
-- [BRK423: Forging modern security with Copilot for Security​​](https://github.com/microsoft/aitour-cybersecurity-posture-with-copilot)
+- [BRK423: Forging modern security with Copilot for Security​​](https://github.com/microsoft/aitour-modern-security-with-copilot)
 - [BRK430: Build and customize copilots with Copilot Studio](https://github.com/microsoft/aitour-copilot-studio-agents-and-experiences)
-- [BRK431: Essential prompting for GitHub Copilot in VS Code](https://github.com/microsoft/aitour-github-copilot-can-do-that)
-- [BRK432: Advanced Coding: Visual Studio & GitHub Copilot](https://github.com/microsoft/aitour-coding-mastery-with-github-copilot)
+- [BRK431: Essential prompting for GitHub Copilot in VS Code](https://github.com/microsoft/aitour-Essential-Prompting-for-GitHub-Copilot-in-VS-Code)
+- [BRK432: Advanced Coding: Visual Studio & GitHub Copilot](https://github.com/microsoft/aitour-advanced-coding-visual-studio-and-github-copilot)
 - [BRK433: Developers guide to customizing Microsoft Copilot](https://github.com/microsoft/aitour-customizing-microsoft-copilot)
 - [BRK460: Microsoft Fabric: What's new and what's next](https://github.com/microsoft/aitour-whats-new-with-fabric)
 - [BRK461: Next gen AI apps with databases at scale anywhere](https://github.com/microsoft/aitour-ai-apps-with-scalable-database)
 - [BRK462: Microsoft Fabric: Reimagine Real-Time Intelligence](https://github.com/microsoft/aitour-reimagine-fabric-intelligence)
 - [BRK463: Production-ready RAG with Azure AI Search](https://github.com/microsoft/aitour-rag-with-ai-search)
 - [BRK470: Leverage cloud native infra for intelligent apps](https://github.com/microsoft/aitour-cloud-native-apps-with-azure-ai-and-aks)
-- [BRK471: Leverage AI for infrastructure management](https://github.com/microsoft/aitour-leveraging-ai-for-infrastructure-managaement)
+- [BRK471: Leverage AI for infrastructure management](https://github.com/microsoft/aitour-leveraging-ai-for-infrastructure-management)
 - [BRK472: Preparing for your organization's AI workloads​](https://github.com/microsoft/aitour-preparing-for-ai-workloads)
 - [BRK473: Optimizing your AI costs​](https://github.com/microsoft/aitour-opimizing-your-ai-costs)

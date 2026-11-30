@@ -187,8 +187,8 @@ export const overrides = {
   'build/branding.md': { title: 'Build //localhost 2026 · branding' },
   'build/reimbursement.md': { title: 'Build //localhost 2026 · reimbursement' },
   'ai-community-day.md': { status: 'archived', review: ['The original program date range is ambiguous. These instructions are retained for reference, not as a current event offer.'] },
-  'presentations.md': { summary: 'Reusable presentation decks, with source editions identified for organizers.', review: ['These materials include 2025 editions. Check the linked repositories and demos before delivery; inclusion is not a guarantee that every technical step is current.'] },
-  'workshops.md': { summary: 'Hands-on workshops with duration, skill level, and Azure requirements.', review: ['These workshops come from the 2025 Bootcamp edition. Check the linked instructions and prerequisites before using them at a new event.'] },
+  'presentations.md': { summary: 'Archived 2025 Bootcamp and AI Tour presentation decks, kept for reference.', review: ['All linked repositories are archived (verified 30 November 2026). Treat these decks as reference material and check every demo before delivery.'] },
+  'workshops.md': { summary: 'Archived 2025 Bootcamp workshops with duration, skill level, and Azure requirements.', review: ['These 2025 Bootcamp workshops are archived and their hosted sites are offline (verified 30 November 2026). Test every step against current services before using them at an event.'] },
 };
 
 const conferenceSite = 'https://globalaiconference.city/';

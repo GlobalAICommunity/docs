@@ -18,8 +18,8 @@ The [benefits overview](/chapter-benefits/) explains how to use these resources.
 
 ## Find something to teach
 
-- [Workshops](/workshops): hands-on materials with duration, level, and prerequisites.
-- [Presentations](/presentations): slide decks and repositories you can use to shape your sessions.
+- [Workshops](/workshops): archived 2025 hands-on materials, kept for reference. Test them before use.
+- [Presentations](/presentations): archived 2025 slide decks and repositories you can use to shape your sessions.
 - [AgentCamp 2026 content](/agentcamp/content): archived workshops and talks that may still be useful.
 - [Build //localhost 2026 content](/build/content): archived labs and breakout sessions.
 
