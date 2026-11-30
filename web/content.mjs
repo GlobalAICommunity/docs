@@ -133,7 +133,7 @@ export const overrides = {
   'chapter-playbook/transferring.md': { status: 'draft' },
   'chapter-playbook/code-of-conduct.md': { review: ['The linked chapter offboarding process is still a draft. The official Code of Conduct remains the authoritative reference.'] },
   'chapter-benefits/meetup.md': { status: 'archived', section: 'updates', title: 'Meetup retirement notice' },
-  'platform-event-management.md': { status: 'draft', summary: 'A placeholder for future event publishing, registration, check-in, and reporting guidance.' },
+  'platform-event-management.md': { summary: 'Create, publish, and run a chapter event on the platform: registration, agenda, attendee messages, check-in, and the event report.' },
   'ignite-localhost.md': { guideTitle: 'Ignite //localhost', headingAliases: { 'from-application-to-reporting': 'tl-dr-for-hosts' } },
   'ignite-localhost/create-event.md': { navTitle: 'Create your event' },
   'ignite-localhost/content-and-labs.md': { navTitle: 'Official content and labs' },

@@ -129,9 +129,10 @@ test('the HQ-run Global AI Conference points to its website and old URLs redirec
 test('search excludes private-discovery pages and drafts, with archives opt-in', async () => {
   const json = await readFile(join(output, 'assets/search-index.json'), 'utf8');
   const index = MiniSearch.loadJSON(json, searchOptions);
-  for (const path of ['partnerships/partnership-proposal.md', 'chapter-playbook/offboarding.md', 'chapter-playbook/transferring.md', 'platform-event-management.md']) {
+  for (const path of ['partnerships/partnership-proposal.md', 'chapter-playbook/offboarding.md',   'chapter-playbook/transferring.md']) {
     assert.equal(index.has(path), false, path);
   }
+    assert.ok(index.has('platform-event-management.md'));
   const current = index.search('AgentCamp', { filter: result => result.status === 'current' });
   assert.ok(current.every(result => result.status === 'current'));
   assert.ok(index.search('AgentCamp').some(result => result.id === 'agentcamp/register.md'));

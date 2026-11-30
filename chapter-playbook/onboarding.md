@@ -41,7 +41,7 @@ Email [support@globalai.community](mailto:support@globalai.community) to request
 
 ### Events on the Global AI Community platform
 
-Publish all chapter events on the Global AI Community platform; this is where members find and register for your events. HQ no longer creates or pays for Meetup groups for chapters ([Meetup retirement notice](/chapter-benefits/meetup)). If your chapter wants to keep running its own Meetup group, you can, but you fund and manage it yourself, and your events must still be published on the Global AI Community platform.
+Publish all chapter events on the Global AI Community platform; this is where members find and register for your events. HQ no longer creates or pays for Meetup groups for chapters ([Meetup retirement notice](/chapter-benefits/meetup)). If your chapter wants to keep running its own Meetup group, you can, but you fund and manage it yourself, and your events must still be published on the Global AI Community platform. The [event management walkthrough](/platform-event-management) explains how to create, publish, and run an event there.
 
 ## Before your first event
 
