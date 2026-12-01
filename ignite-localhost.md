@@ -8,6 +8,9 @@ actions:
     href: /ignite-localhost/create-event.html
   - label: See the key dates
     href: "#key-dates"
+video:
+  src: https://player.vimeo.com/video/1251662197?dnt=1&title=0&byline=0&portrait=0
+  title: Why host Microsoft Ignite //localhost (video, 80 seconds)
 ---
 
 # Microsoft Ignite &#47;&#47;localhost

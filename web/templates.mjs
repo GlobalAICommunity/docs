@@ -160,15 +160,20 @@ function guideChapters(page, pages) {
 }
 
 export function landingPage(page, pages) {
-  const { eyebrow, actions } = page.data;
+  const { eyebrow, actions, video } = page.data;
   const { html, headingId, headingAliases } = articleWithAliases(page);
-  return shell(page, `<main class="landing-page" id="main" tabindex="-1">
-    <header class="landing-hero">
-      <div class="container">
-        <p class="eyebrow">${e(eyebrow)}</p>
+  if (video && !(/^https:\/\/(player\.vimeo\.com\/video|www\.youtube(-nocookie)?\.com\/embed)\//.test(video.src ?? '') && video.title)) {
+    throw new Error(`${page.path}: landing video needs a Vimeo or YouTube embed src and a title.`);
+  }
+  const copy = `<p class="eyebrow">${e(eyebrow)}</p>
         ${headingAliases}<h1${headingId ? ` id="${e(headingId)}"` : ''}>${e(page.title)}</h1>
         <p class="landing-intro">${e(page.summary)}</p>
-        <div class="landing-actions">${actions.map((action, index) => `<a class="button ${index === 0 ? 'button-ink' : 'button-outline'}" href="${e(action.href)}">${e(action.label)} ${arrow}</a>`).join('')}</div>
+        <div class="landing-actions">${actions.map((action, index) => `<a class="button ${index === 0 ? 'button-ink' : 'button-outline'}" href="${e(action.href)}">${e(action.label)} ${arrow}</a>`).join('')}</div>`;
+  return shell(page, `<main class="landing-page" id="main" tabindex="-1">
+    <header class="landing-hero${video ? ' landing-hero-video' : ''}">
+      <div class="container">
+        ${video ? `<div class="landing-hero-copy">${copy}</div>
+        <div class="landing-video"><iframe src="${e(video.src)}" title="${e(video.title)}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>` : copy}
       </div>
     </header>
     <article class="landing-content container">${html}${guideChapters(page, pages)}</article>

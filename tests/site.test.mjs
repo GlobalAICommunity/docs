@@ -260,6 +260,11 @@ test('brand typography, asset licenses and local font files ship with the site',
   await stat(join(output, 'assets/minisearch-LICENSE.txt'));
 });
 
+test('the Ignite landing hero embeds the host welcome video beside the copy', async () => {
+  const html = await htmlFor('ignite-localhost.md');
+  assert.match(html, /<header class="landing-hero landing-hero-video">[\s\S]*<div class="landing-video"><iframe src="https:\/\/player\.vimeo\.com\/video\/1251662197\?dnt=1[^"]*" title="Why host Microsoft Ignite \/\/localhost[^"]*"[\s\S]*<\/header>/);
+});
+
 test('the events landing page offers seasonal, year-round and organizer blocks', async () => {
   const page = pages.get('events.md');
   assert.equal(page.data.layout, 'landing');
