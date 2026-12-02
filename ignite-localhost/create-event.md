@@ -5,7 +5,7 @@ description: Create and submit a Microsoft Ignite //localhost 2027 event through
 
 # Create your Ignite &#47;&#47;localhost event
 
-Submit your **Microsoft Ignite &#47;&#47;localhost 2027** event through Global AI Community by **30 December 2026**. You can apply with just your city if you do not have a confirmed venue yet.
+Submit your **Microsoft Ignite &#47;&#47;localhost 2027** event through Global AI Community by **30 December 2026**. You can apply with just your city if you do not have a confirmed venue yet. Each organizer can host **one** event.
 
 <p><a class="button button-ink" href="https://globalai.community/my/events/add?kind=global">Create your event <span aria-hidden="true">↗</span></a></p>
 

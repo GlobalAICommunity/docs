@@ -71,7 +71,7 @@ Bring developers, AI builders, students, and technology professionals together f
 
 ### Who can host
 
-Apply as an individual or on behalf of a Global AI Community chapter. **You do not need to lead a chapter or be a Microsoft MVP.** You can apply before you have a confirmed venue.
+Apply as an individual or on behalf of a Global AI Community chapter. **You do not need to lead a chapter or be a Microsoft MVP.** Each organizer can host **one** event. You can apply before you have a confirmed venue.
 
 </div>
 <div class="landing-card">
