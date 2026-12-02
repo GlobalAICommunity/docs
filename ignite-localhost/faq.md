@@ -18,6 +18,10 @@ description: Find answers to common questions about organizing an Ignite //local
 No. Anyone can apply through Global AI Community. Choose your chapter if you organize on its behalf. Otherwise choose **As a person**.
 :::
 
+::: details Can I host more than one event?
+No. Each organizer can host **one** Ignite &#47;&#47;localhost event.
+:::
+
 ::: details How do I apply, and by when?
 Submit by **30 December 2026**. Sign in to Global AI Community, open **Events**, select **Organize an event** and choose the **Ignite &#47;&#47;Localhost** calendar. Do not choose **Add an external event**. The [creation guide](./create-event.md) shows each screen.
 :::
