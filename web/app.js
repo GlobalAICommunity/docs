@@ -623,6 +623,33 @@ if (igniteBanner) {
     return y;
   };
   const line = (entry, size, options = {}) => entry && { ...entry, size, weight: 400, alpha: 1, gap: 0, spacing: 0, ...options };
+  // Crop transparent padding so logos line up with the text edge.
+  const trim = (image, minWidth = 0) => {
+    const scale = Math.max(1, minWidth / image.width);
+    const source = document.createElement('canvas');
+    source.width = Math.round(image.width * scale);
+    source.height = Math.round(image.height * scale);
+    const context = source.getContext('2d', { willReadFrequently: true });
+    context.drawImage(image, 0, 0, source.width, source.height);
+    const { data } = context.getImageData(0, 0, source.width, source.height);
+    let left = source.width, right = -1, top = source.height, bottom = -1;
+    for (let y = 0; y < source.height; y += 1) {
+      for (let x = 0; x < source.width; x += 1) {
+        if (data[(y * source.width + x) * 4 + 3] > 8) {
+          if (x < left) left = x;
+          if (x > right) right = x;
+          if (y < top) top = y;
+          if (y > bottom) bottom = y;
+        }
+      }
+    }
+    if (right < 0) return source;
+    const trimmed = document.createElement('canvas');
+    trimmed.width = right - left + 1;
+    trimmed.height = bottom - top + 1;
+    trimmed.getContext('2d').drawImage(source, left, top, trimmed.width, trimmed.height, 0, 0, trimmed.width, trimmed.height);
+    return trimmed;
+  };
   const footerLogo = (data, height, gap) => data.hosted
     ? { image: images.gaic, height: height * 1.25, gap }
     : { image: images.microsoft, height: height * 0.95, gap };
@@ -657,7 +684,7 @@ if (igniteBanner) {
     const size = Math.min(box.w * 0.19, box.h / 4.4);
     const logoHeight = size * 0.36;
     const hostHeight = size * 0.3;
-    const lockup = { image: images.logo, height: logoHeight, gap: 0 };
+    const lockup = { image: images.logo, height: logoHeight * 0.6, gap: 0 };
     context.textBaseline = 'alphabetic';
     if (data.template !== 'announcement') paint(context, [lockup], box.x, box.y, box.w);
     const hostTop = box.y + box.h - hostHeight;
@@ -666,8 +693,8 @@ if (igniteBanner) {
     let items;
     if (data.template === 'announcement') {
       items = [
-        { ...lockup, height: size * 0.62 },
-        line({ ...data.city, text: `is coming to ${data.city.text}!` }, size * 0.42, { gap: size * 0.06, maxRows: 2 }),
+        { ...lockup, height: size * 0.37 },
+        line({ ...data.city, text: `is coming to ${data.city.text}!` }, size * 0.42, { gap: size * 0.2, maxRows: 2 }),
         line({ lines: ['Big ideas.', 'Practical learning.', 'Local connections.'] }, size * 0.48, { gap: size * 0.34, optional: true }),
         line({ text: 'Register now' }, size * 0.25, { weight: 600, gap: size * 0.4, button: true }),
         line({ text: freeText }, size * 0.16, { alpha: 0.85, gap: size * 0.2, maxRows: 2 }),
@@ -777,8 +804,8 @@ if (igniteBanner) {
     const unit = banner ? height / 480 : wide ? Math.min(height / 675, width / 1200) : Math.min(width, height * 0.8) / 720;
     const headline = {
       host: () => [
-        { image: images.logo, height: 58 * unit, gap: 0 },
-        line({ ...data.city, text: `is coming to ${data.city.text}!` }, 34 * unit, { gap: 4 * unit, maxRows: 2 }),
+        { image: images.logo, height: 35 * unit, gap: 0 },
+        line({ ...data.city, text: `is coming to ${data.city.text}!` }, 34 * unit, { gap: 16 * unit, maxRows: 2 }),
       ],
       speaker: () => [
         line({ ...data.speaker, text: `Meet ${data.speaker.text}` }, 34 * unit, { maxRows: 2 }),
@@ -938,7 +965,7 @@ if (igniteBanner) {
     document.fonts.load('400 40px "Instrument Sans"'),
     document.fonts.load('600 40px "Instrument Sans"'),
   ]).then(([landscape, portrait, logo, gaic, microsoft]) => {
-    images = { landscape, portrait, logo, gaic, microsoft: reversed(microsoft) };
+    images = { landscape, portrait, logo: trim(logo), gaic: trim(gaic, 1600), microsoft: trim(reversed(microsoft)) };
     igniteBanner.classList.add('is-ready');
     render();
   }).catch(() => { status.textContent = 'The banner generator could not load. Ask support@globalai.community for help.'; });
