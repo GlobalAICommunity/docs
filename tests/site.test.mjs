@@ -265,6 +265,22 @@ test('the Ignite landing hero embeds the host welcome video beside the copy', as
   assert.match(html, /<header class="landing-hero landing-hero-video">[\s\S]*<div class="landing-video"><iframe src="https:\/\/player\.vimeo\.com\/video\/1251662197\?dnt=1[^"]*" title="Why host Microsoft Ignite \/\/localhost[^"]*"[\s\S]*<\/header>/);
 });
 
+test('the Ignite banner generator offers every platform format and ships its artwork', async () => {
+  const html = await htmlFor('ignite-localhost/banner-generator.md');
+  assert.match(html, /data-ignite-banner/);
+  const sizes = [...html.matchAll(/data-width="(\d+)" data-height="(\d+)"/g)].map(([, width, height]) => `${width}x${height}`);
+  assert.deepEqual(sizes, ['1200x675', '1776x444', '1080x1080', '1080x1350', '1080x1920', '1920x1005', '1200x1200']);
+  assert.match(html, /name="timezone"/);
+  assert.match(html, /name="clock" value="12"/);
+  assert.match(html, /type="checkbox" name="hosted" checked/);
+  for (const template of ['event', 'announcement', 'host', 'speaker', 'thanks']) assert.match(html, new RegExp(`name="template" value="${template}"`));
+  assert.match(html, /name="photo" type="file"/);
+  for (const file of ['background-landscape.jpg', 'background-portrait.jpg', 'ignite-localhost-logo-white.png', 'microsoft-logo.png']) {
+    await stat(join(output, 'media/ignite-localhost/banner-generator', file));
+  }
+  assert.match(await htmlFor('ignite-localhost/digital-assets.md'), /href="\/ignite-localhost\/banner-generator.html"/);
+});
+
 test('the events landing page offers seasonal, year-round and organizer blocks', async () => {
   const page = pages.get('events.md');
   assert.equal(page.data.layout, 'landing');

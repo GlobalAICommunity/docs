@@ -572,3 +572,15 @@ kbd { font: .75rem var(--body); padding: 0 6px; border: 1px solid #ccc8bd; borde
   .event-banner-layout { grid-template-columns: 1fr; }
   .event-banner-row { grid-template-columns: 1fr; }
 }
+.ignite-banner-layout { display: grid; gap: 28px; }
+.ignite-banner-form .logo-generator-city > span small { display: inline; }
+.ignite-banner-formats small, .ignite-banner-templates small { color: var(--muted); font-size: .78rem; white-space: nowrap; }
+.ignite-banner-templates small { white-space: normal; }
+.event-banner-form input[type="file"] { padding: 10px; font-size: .88rem; cursor: pointer; }
+.ignite-banner-check { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; color: var(--ink); font-weight: 600; font-size: .88rem; cursor: pointer; }
+.event-banner-form .ignite-banner-check input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: var(--ink); }
+.ignite-banner-check small { flex-basis: 100%; padding-left: 28px; }
+.ignite-banner-time input[type="time"] { min-height: 50px; }
+.ignite-banner-output { min-width: 0; }
+.ignite-banner-stage { display: grid; place-items: center; padding: clamp(12px, 3vw, 28px); border-radius: 18px; background: #0a0d34; }
+.ignite-banner-stage canvas { display: block; max-width: 100%; max-height: min(620px, 72vh); width: auto; height: auto; border-radius: 6px; }
