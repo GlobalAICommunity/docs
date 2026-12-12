@@ -288,10 +288,20 @@ test('the events landing page offers seasonal, year-round and organizer blocks',
   for (const heading of ['Seasonal events', 'Year-round events', 'Partner opportunities', 'Organizer guide']) {
     assert.ok(page.headings.some(item => item.text === heading), heading);
   }
-  for (const link of ['/ignite-localhost.html', '/agentic-nights.html', '/agentcamp/', '/global-ai-conference/', '/partner-led-events.html', '/organisers-101/']) {
+  for (const link of ['/ignite-localhost.html', '/agentic-nights.html', '/global-ai-bootcamp/', '/global-ai-conference/', '/partner-led-events.html', '/organisers-101/']) {
     assert.ok(page.links.some(href => href.startsWith(link)), link);
   }
   assert.ok(navigation.events[0][1].includes('events.md'));
+});
+
+test('Global AI Bootcamp 2027 has its own landing page and keeps the old AgentCamp checklist URL', async () => {
+  const page = pages.get('global-ai-bootcamp/index.md');
+  assert.equal(page.data.layout, 'landing');
+  assert.match(await htmlFor('global-ai-bootcamp/index.md'), /id="key-dates"/);
+  assert.deepEqual(guides['global-ai-bootcamp/index.md'], ['global-ai-bootcamp/register.md', 'global-ai-bootcamp/checklist.md', 'global-ai-bootcamp/faq.md']);
+  assert.match(await htmlFor('agentcamp/index.md'), /href="\/global-ai-bootcamp\/"/);
+  const redirect = await htmlFor('agentcamp/checklist.md');
+  assert.match(redirect, /url=\/global-ai-bootcamp\/checklist\.html/);
 });
 
 test('event guides split into chapters with a breadcrumb trail and forwarded anchors', async () => {

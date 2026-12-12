@@ -4,27 +4,12 @@ outline: deep
 
 # Global AI Bootcamp
 
-**The flagship event for every Global AI chapter.**
+**Global AI Bootcamp 2027 has a new home.**
 
-Global AI Bootcamp runs from February through April 2027. It is the moment when chapters around the world learn, build, and share together through talks, workshops, demos, and hands-on labs.
+Dates, the registration guide, the organizer checklist and the FAQ for the February–April 2027 season are on the [Global AI Bootcamp page](/global-ai-bootcamp/).
 
-## Key details
+<p><a class="button button-ink" href="/global-ai-bootcamp/">Go to Global AI Bootcamp 2027 <span aria-hidden="true">→</span></a></p>
 
-- **Season:** February–April 2027
-- **Format:** Meetup, workshop day, or conference
-- **Suggested duration:** 2 hours to a full day
-- **Content:** Shared global content combined with local speakers and workshops
-- **Participation:** Every Global AI chapter is encouraged to organize an event
-- **Audience:** Developers, AI practitioners, students, and people learning to build with AI
+## AgentCamp 2026
 
-The 2027 content pack, branding, registration dates, and organizer benefits will be published before the season begins.
-
-## What makes it the flagship event
-
-- A coordinated global campaign across chapters.
-- Flexible formats for communities of different sizes.
-- Shared learning content and practical workshops.
-- Global visibility for participating chapters and organizers.
-- A clear opportunity for every chapter to participate.
-
-For organizer support, use the [Organizer 101 guide](/organisers-101/), join [Discord](https://gaic.io/discord), or email [support@globalai.community](mailto:support@globalai.community).
+In 2026 the program ran as AgentCamp. Its [content](/agentcamp/content.md), [branding](/agentcamp/branding.md), [registration guide](/agentcamp/register.md), [FAQ](/agentcamp/faq.md) and [benefits](/agentcamp/benefits.md) are archived for reference. They do not describe the 2027 season.

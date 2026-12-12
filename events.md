@@ -35,7 +35,7 @@ Join a coordinated global campaign. Each season has a shared theme, content, bra
 <div class="event-timeline">
 
 1. **Nov 2026–Jan 2027** [Global AI Nights](/agentic-nights)
-2. **Feb–Apr 2027** [Global AI Bootcamp](/agentcamp/)
+2. **Feb–Apr 2027** [Global AI Bootcamp](/global-ai-bootcamp/)
 3. **May–Jun 2027** [Global AI Connect](/global-ai-connect)
 4. **Jul–Aug 2027** [Global AI Construct](/construct)
 
