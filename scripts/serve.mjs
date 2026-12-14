@@ -59,7 +59,7 @@ if (process.argv.includes('--watch')) {
   let timer;
   let queue = Promise.resolve();
   watch(root, { recursive: true }, (event, filename) => {
-    if (!filename || /^(?:node_modules|dist|\.git)(?:\/|$)/.test(filename) || !/\.(?:md|mjs|js|css)$/.test(filename)) return;
+    if (!filename || /^(?:node_modules|dist|\.git)(?:[\\/]|$)/.test(filename) || !/\.(?:md|mjs|js|css)$/.test(filename)) return;
     clearTimeout(timer);
     timer = setTimeout(() => {
       queue = queue.then(async () => {

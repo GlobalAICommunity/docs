@@ -192,6 +192,17 @@ kbd { font: .75rem var(--body); padding: 0 6px; border: 1px solid #ccc8bd; borde
 .event-guide-image { margin: 26px 0 36px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--cream); }
 .prose .event-guide-image img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
 .event-guide-image figcaption { padding: 14px 18px; border-top: 1px solid var(--line); background: var(--white); color: var(--muted); font-size: .86rem; }
+.recap-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 22px 0 34px; }
+.recap-gallery figure { margin: 0; }
+.prose .recap-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin: 0; }
+.recap-gallery.recap-wide img { aspect-ratio: 16 / 9; }
+.recap-gallery.recap-badges { grid-template-columns: repeat(auto-fit, minmax(120px, 160px)); }
+.prose .recap-gallery.recap-badges img { aspect-ratio: auto; object-fit: contain; }
+.recap-gallery figcaption, .recap-people figcaption { margin-top: 8px; color: var(--muted); font-size: .86rem; line-height: 1.4; }
+.recap-people { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 18px; margin: 22px 0 34px; text-align: center; }
+.recap-people figure { margin: 0; }
+.prose .recap-people img { display: block; width: 96px; height: 96px; margin: 0 auto; border-radius: 50%; object-fit: cover; }
+.recap-people figcaption strong { display: block; color: var(--ink); }
 .prose iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 14px; }
 .prose blockquote { margin: 1.5em 0; border-left: 3px solid var(--blue); padding: 16px 23px; background: var(--cream); border-radius: 0 14px 14px 0; }
 .prose blockquote > :last-child { margin-bottom: 0; }

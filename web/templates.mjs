@@ -103,8 +103,8 @@ export function homePage(page) {
     <section class="container season-band"><div><p class="eyebrow">Plan ahead · 2026 / 2027</p><h2>Your next event starts here.</h2><p>Explore the seasonal chapter programs, year-round Global AI Community Connect, and the HQ-led Global AI Conference.</p></div><a class="button button-ink" href="/events.html">Explore events <span aria-hidden="true">→</span></a></section>
     <section class="section container"><div class="section-heading"><div><p class="eyebrow">Stay in the loop</p><h2>From the chapter community.</h2></div><a class="text-link" href="/updates/">All updates & archives <span aria-hidden="true">→</span></a></div>
       <div class="updates-grid">
+        <a class="update-card" href="/chapter-leads-meeting/december-2026.html"><span class="date-label">December 2026 · meeting recap</span><h3>Closing out 2026 together.</h3><p>Conference highlights, Global AI Nights, Bootcamp 2027, and new platform features.</p><span class="text-link">Read the recap <span aria-hidden="true">→</span></span></a>
         <a class="update-card" href="/chapter-leads-meeting/august-2026.html"><span class="date-label">August 2026 · meeting recap</span><h3>A new season. A shared direction.</h3><p>Advisory Board nominations, chapter tools, and a preview of the event season.</p><span class="text-link">Read the recap <span aria-hidden="true">→</span></span></a>
-        <a class="update-card" href="/chapter-leads-meeting/july-2026.html"><span class="date-label">July 2026 · meeting recap</span><h3>A new home for your chapter.</h3><p>The community dashboard, organizer tools, and the 2026 program wrap-up.</p><span class="text-link">Read the recap <span aria-hidden="true">→</span></span></a>
       </div>
     </section>
   </main>`);

@@ -8,8 +8,8 @@ Keep up with the community, or find material from a previous program. Meeting re
 
 ## Chapter updates
 
+- [December 2026](/chapter-leads-meeting/december-2026): conference highlights, Global AI Nights, Bootcamp 2027, and new platform features.
 - [August 2026](/chapter-leads-meeting/august-2026): Advisory Board nominations, chapter tools, and the new event season.
-- [July 2026](/chapter-leads-meeting/july-2026): the community dashboard and the AgentCamp and Build wrap-up.
 - [All chapter meeting recaps](/chapter-leads-meeting/): recordings and notes from earlier meetings.
 
 ## Current programs
