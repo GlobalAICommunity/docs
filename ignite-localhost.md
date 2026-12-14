@@ -146,7 +146,7 @@ Use the [sample agenda and lab checklist](/ignite-localhost/content-and-labs.md)
 
 ### Promotional resources
 
-Find [organizer logos and announcement guidance](/ignite-localhost/digital-assets.md). Link to your public Global AI Community event page so attendees can register.
+Make [localized event banners](/ignite-localhost/banner-generator.md) and find [logos and announcement guidance](/ignite-localhost/digital-assets.md). Link to your public Global AI Community event page so attendees can register.
 
 </div>
 <div class="landing-card">
