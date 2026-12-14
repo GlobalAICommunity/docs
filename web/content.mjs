@@ -76,7 +76,7 @@ export const navigation = {
     ['Sponsorship & content', ['partnerships/newsletter.md']],
   ],
   updates: [
-    ['Community updates', ['updates/index.md', 'chapter-leads-meeting/index.md', 'chapter-leads-meeting/august-2026.md', 'chapter-leads-meeting/july-2026.md', 'chapter-leads-meeting/february-2026.md', 'chapter-leads-meeting/january-2026.md', 'chapter-leads-meeting/december-2025.md', 'chapter-leads-meeting/november-2025.md']],
+    ['Community updates', ['updates/index.md', 'chapter-leads-meeting/index.md', 'chapter-leads-meeting/december-2026.md', 'chapter-leads-meeting/november-2026.md', 'chapter-leads-meeting/october-2026.md', 'chapter-leads-meeting/august-2026.md', 'chapter-leads-meeting/july-2026.md', 'chapter-leads-meeting/june-2026.md', 'chapter-leads-meeting/april-2026.md', 'chapter-leads-meeting/march-2026.md', 'chapter-leads-meeting/february-2026.md', 'chapter-leads-meeting/january-2026.md', 'chapter-leads-meeting/december-2025.md', 'chapter-leads-meeting/november-2025.md']],
     ['Previous programs', ['agentcamp/register.md', 'agentcamp/content.md', 'agentcamp/branding.md', 'agentcamp/faq.md', 'agentcamp/benefits.md', 'build/organize.md', 'build/content.md', 'build/register.md', 'build/branding.md', 'build/reimbursement.md', 'ai-community-day.md']],
     ['Previous tools', ['chapter-benefits/meetup.md']],
   ],
