@@ -4,7 +4,11 @@
 
 Our last meeting of the year looked back at two Global AI Conference events, checked in on the Global AI Nights season, and walked through new platform features for running your chapter. We also shared a first look at something new we're building.
 
-If you missed the meeting, check out the summary below.
+If you missed the meeting, you can watch the full recording or check out the summary below.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WWZDZCM3XO0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+<p><strong>Slides</strong>: <a href="/media/chapter-leads-meeting/december-2026/chapter-leads-meeting-december-2026.pdf" target="_blank" rel="noopener">View PDF</a> · <a href="/media/chapter-leads-meeting/december-2026/chapter-leads-meeting-december-2026.pdf" download>Download PDF (2.5 MB)</a></p>
 
 ## 1. Highlights: Global AI Conference Sydney and Baku
 
@@ -94,7 +98,7 @@ Ways to use [Global AI Learn](https://globalai.community/learn) with your chapte
 
 ## 8. Platform Updates: What's New for Running Your Chapter
 
-Four features you can use today.
+Five features you can use today.
 
 ### Call for speakers
 
@@ -127,6 +131,14 @@ Email every chapter member, not just the people registered for one event. Each m
 **Where to find it**: Chapter → Messages → Send message. Event attendees are under Event → Messages.
 
 <figure class="event-guide-image"><img src="/media/chapter-leads-meeting/december-2026/messages.png" alt="Chapter messages screen on the Global AI platform" loading="lazy"><figcaption>Messages</figcaption></figure>
+
+### Public profile
+
+Your own community profile: one page that shows the chapters you lead, the events you have run, and your badges, certificates and awards. It's easy to share with speakers, sponsors and your network. Your profile is private until you publish it. You can make it visible to members only or to everyone.
+
+**Where to find it**: Profile → Public profile. Pick your handle and who can see it.
+
+<figure class="event-guide-image"><img src="/media/chapter-leads-meeting/december-2026/public-profile.jpg" alt="A public community profile on the Global AI platform" loading="lazy"><figcaption>Public profile</figcaption></figure>
 
 ## 9. We're Posting Regularly on the Blog
 
