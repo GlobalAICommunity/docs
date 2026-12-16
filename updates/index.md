@@ -9,7 +9,8 @@ Keep up with the community, or find material from a previous program. Meeting re
 ## Chapter updates
 
 - [December 2026](/chapter-leads-meeting/december-2026): conference highlights, Global AI Nights, Bootcamp 2027, and new platform features.
-- [August 2026](/chapter-leads-meeting/august-2026): Advisory Board nominations, chapter tools, and the new event season.
+- [November 2026](/chapter-leads-meeting/november-2026): Global AI Learn at your events, Global AI Nights, the Ignite meetup, and the world tour wrap-up.
+- [October 2026](/chapter-leads-meeting/october-2026): the Global AI Learn launch, five new chapters, and the Advisory Board review.
 - [All chapter meeting recaps](/chapter-leads-meeting/): recordings and notes from earlier meetings.
 
 ## Current programs
