@@ -42,7 +42,7 @@ Bring an approved Microsoft Ignite session to local developers, students and AI 
 
 ### Build the local plan
 
-Host between **11 January and 15 February 2027**. Aim for three to four hours; [hands-on labs are optional](/ignite-localhost/content-and-labs.md). Once approved and the venue is confirmed, promote your public Global AI event page anywhere. If another site takes sign-ups, the event loses reimbursement eligibility.
+Host between **11 January and 15 February 2027**. Pick one of 11 [content packs](/ignite-localhost/content-packs.md): two breakouts and one hands-on lab in about four hours. Once approved and the venue is confirmed, promote your public Global AI event page anywhere. If another site takes sign-ups, the event loses reimbursement eligibility.
 
 </li>
 <li>
@@ -78,7 +78,7 @@ Apply as an individual or on behalf of a Global AI Community chapter. **You do n
 
 ### What you can run
 
-Run a fully in-person event with approved Ignite sessions. Labs are optional. Add your own examples, Q&A and time for attendees to meet.
+Run a fully in-person event with an official Ignite content pack: two breakouts and one hands-on lab. Add your own examples, Q&A and time for attendees to meet.
 
 </div>
 <div class="landing-card">
@@ -97,7 +97,7 @@ Welcome developers, students and anyone interested in the topics you choose. Att
 
 ### One Ignite experience. Your local community.
 
-Choose sessions that answer your audience's questions. The [sample evening agenda](/ignite-localhost/content-and-labs.md#build-a-local-agenda) shows how to fit a breakout, a lab and discussion into three hours.
+Choose sessions that answer your audience's questions. Start with a [content pack](/ignite-localhost/content-packs.md). The [sample evening agenda](/ignite-localhost/content-and-labs.md#build-a-local-agenda) shows how to fit two breakouts, a lab and discussion into about four hours.
 
 A strong &#47;&#47;localhost event can combine:
 
@@ -107,7 +107,7 @@ A strong &#47;&#47;localhost event can combine:
 - Local expert perspectives and community Q&A.
 - Time for networking and meaningful connections.
 
-A **three-to-four-hour** event is recommended. Breakout sessions are approximately **45 minutes** and instructor-led labs approximately **75 minutes**. Labs are encouraged, not required. Approved hosts may request up to three; wait for confirmation before announcing one.
+An event of **about four hours** is recommended. Each content pack has two breakout sessions of approximately **45 minutes** and one instructor-led lab of approximately **75 minutes**. You can run only one lab per event. Wait for us to confirm your lab before announcing it.
 
 </section>
 
@@ -139,7 +139,7 @@ Start early enough to secure a venue, choose content, and give your community ti
 
 ### Official content
 
-Use the [sample agenda and lab checklist](/ignite-localhost/content-and-labs.md) to plan your event around approved Ignite sessions.
+Choose one of 11 [official content packs](/ignite-localhost/content-packs.md), then use the [sample agenda and lab checklist](/ignite-localhost/content-and-labs.md) to plan your event. Watch the [five-minute keynote recap](/ignite-localhost/content-and-labs.md#watch-the-keynote-recap) to catch up on the announcements.
 
 </div>
 <div class="landing-card">

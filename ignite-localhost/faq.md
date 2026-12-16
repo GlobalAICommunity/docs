@@ -48,10 +48,10 @@ No. This edition is **fully in person and free to attend**. Choose an accessible
 Once your event is approved and your venue is confirmed, share your public **Global AI Community event page**. You can share this link on other sites, but if another system accepts registrations for your event, **we will decline reimbursement for the entire event**. See [digital assets](./digital-assets.md) for help preparing your announcement.
 :::
 
-::: details How long should the event be? Is a lab required?
-Plan for **three to four hours**. A breakout takes about 45 minutes; a lab takes about 75 minutes.
+::: details How long should the event be? How many labs can I run?
+Plan for **about four hours**. The standard format is two 45-minute breakouts and one 75-minute lab from your [content pack](./content-packs.md). Each pack has one preset lab, and you can run only one lab per event.
 
-Labs are encouraged, not required. Approved hosts can request up to three. Attendees do not need their own Azure credits or an existing account for the supplied lab environments. See the [sample agenda and lab checklist](./content-and-labs.md).
+Attendees do not need their own Azure credits or an existing account for the supplied lab environments. See the [sample agenda and lab checklist](./content-and-labs.md).
 :::
 
 ::: details Can I add my own examples?

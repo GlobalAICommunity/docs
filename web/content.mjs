@@ -91,6 +91,7 @@ export const guides = {
   'ignite-localhost.md': [
     'ignite-localhost/create-event.md',
     'ignite-localhost/content-and-labs.md',
+    'ignite-localhost/content-packs.md',
     'ignite-localhost/host-readiness.md',
     'ignite-localhost/digital-assets.md',
     'ignite-localhost/banner-generator.md',
@@ -141,6 +142,7 @@ export const overrides = {
   'ignite-localhost.md': { guideTitle: 'Ignite //localhost', headingAliases: { 'from-application-to-reporting': 'tl-dr-for-hosts' } },
   'ignite-localhost/create-event.md': { navTitle: 'Create your event' },
   'ignite-localhost/content-and-labs.md': { navTitle: 'Official content and labs' },
+  'ignite-localhost/content-packs.md': { navTitle: 'Content packs' },
   'ignite-localhost/host-readiness.md': { navTitle: 'Host readiness' },
   'ignite-localhost/digital-assets.md': { navTitle: 'Digital assets' },
   'ignite-localhost/banner-generator.md': { navTitle: 'Banner generator' },
